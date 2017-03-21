@@ -1,1 +1,1 @@
-Not Your Average Web Crawler (N.Y.A.W.C) is open-sourced software licensed under the [MIT license](https://github.com/tijme/not-your-average-web-crawler/blob/master/README.md).
+Not Your Average Web Crawler (N.Y.A.W.C) is open-sourced software licensed under the [MIT license](https://github.com/tijme/not-your-average-web-crawler/blob/master/LICENSE.md).
