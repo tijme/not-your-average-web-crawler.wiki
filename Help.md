@@ -1,1 +1,0 @@
-At this moment there is no real channel for getting help with N.Y.A.W.C, so please contact me via Twitter ([@finnwea](https://twitter.com/finnwea)) if you have any questions.
