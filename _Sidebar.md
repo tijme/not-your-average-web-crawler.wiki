@@ -2,6 +2,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Getting started]]
+* [[Kitchen sink]]
 
 **Contributing**
 * [[Guidelines]]
