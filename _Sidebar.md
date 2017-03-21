@@ -16,3 +16,6 @@
 
 **Your exploit**
 * [[How to implement it]]
+
+**Examples**
+* [[Calculating 'done' percentage]]
