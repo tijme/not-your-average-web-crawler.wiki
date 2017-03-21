@@ -44,7 +44,7 @@ crawler.start_with(Request("https://finnwea.com/"))
 
 ### Before crawler start
 
-Can be used to run some code before the crawler starts crawling. It doesn't have any arguments.
+Can be used to run some code before the crawler starts crawling. It does not receive any arguments.
 
 ```python
 ...
