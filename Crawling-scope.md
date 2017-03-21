@@ -47,9 +47,9 @@ Only crawl pages with the same domain as the startpoint (e.g. only finnwea.com) 
 
 **Ignore similar requests**
 
-Ignore similar requests like `?page=1` & `?page=2` or `/page/1` and `/page/2` if True. Default is True.
+Ignore similar requests like `?page=1` & `?page=2` or `/page/1` and `/page/2` if True. Default is False.
 
-`options.scope.ignore_similar_requests= True`
+`options.scope.ignore_similar_requests = False`
 
 **Maximum crawling depth**
 
