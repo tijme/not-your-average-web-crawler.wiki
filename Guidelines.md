@@ -1,5 +1,1 @@
-**ToDo:**
-
-* How to contribute, merge requests...
-* The guidelines
-* The style guide
+**This topic has yet to be documented.**
