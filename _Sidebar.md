@@ -15,4 +15,3 @@
 
 **Your exploit**
 * [[How to implement it]]
-* [[Example implementation]]
