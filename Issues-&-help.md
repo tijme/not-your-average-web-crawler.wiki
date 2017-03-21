@@ -1,0 +1,1 @@
+At this moment there is no real channel for getting help with N.Y.A.W.C, so please contact me via Twitter ([@finnwea](https://twitter.com/finnwea)) if you have any questions or [create an issue](https://github.com/tijme/not-your-average-web-crawler/issues) if you found a bug.
