@@ -5,8 +5,7 @@
 
 **Contributing**
 * [[Guidelines]]
-* [[Issues]]
-* [[Help]]
+* [[Issues & help]]
 
 **Options**
 * [[Callbacks]]
