@@ -1,7 +1,11 @@
 **Introduction**
 * [[Installation]]
 * [[Getting started]]
+
+**Contributing**
+* [[Guidelines]]
 * [[Issues]]
+* [[Help]]
 
 **Options**
 * [[Callbacks]]
