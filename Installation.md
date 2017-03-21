@@ -2,6 +2,12 @@ There are several ways of installing N.Y.A.W.C. I recommend you to use PIP, sinc
 
 > **Please make sure you are using Python 3.6 or higher.**
 
+## Contents
+
+1. [Install using PIP](#install-using-pip)
+2. [Download as ZIP](#download-as-zip)
+3. [Clone using GIT](#clone-using-git)
+
 ## Install using PIP
 
 All releases of N.Y.A.W.C are available on PyPi ([link](https://pypi.python.org/pypi/nyawc/)).
