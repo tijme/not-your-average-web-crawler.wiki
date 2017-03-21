@@ -44,11 +44,44 @@ crawler.start_with(Request("https://finnwea.com/"))
 
 ### Before crawler start
 
-ToDo
+Can be used to run some code before the crawler starts crawling. It doesn't have any arguments.
+
+```python
+...
+
+def cb_crawler_before_start():
+    print("Started crawling")
+
+options.callbacks.crawler_before_start = cb_crawler_before_start
+
+...
+```
 
 ### After crawler finish
 
-ToDo
+Can be used to run some code after the crawler finished crawling. It receives one argument, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py).
+
+* queue.request contains a [Request](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/http/Request.py).
+* queue.response contains a [Response](http://docs.python-requests.org/en/master/).
+
+```python
+...
+
+def cb_crawler_after_finish(queue):
+    # Print the amount of request/response pairs that were found.
+    print("Crawler finished, found " + str(queue.get_count()) + " requests.")
+
+    # Iterate over all request/response pairs that were found.
+    for queue_item in queue.get_all():
+        print("Request method {}".format(queue_item.request.method))
+        print("Request URL {}".format(queue_item.request.url))
+        print("Request POST data {}".format(queue_item.request.data))
+        # print("Response body {}".format(queue_item.response.text))
+
+options.callbacks.crawler_after_finish = cb_crawler_after_finish
+
+...
+```
 
 ### Before request start
 
