@@ -87,11 +87,9 @@ options.callbacks.crawler_after_finish = cb_crawler_after_finish
 
 Can be used to run some code after the crawler finished crawling. It receives two arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items) and [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L189), which is the item (request/response pair) in the queue that will now be executed.
 
-By returning `CrawlerActions.DO_SKIP_TO_NEXT`, this queue_item (request/response pair) will be skipped.
-
-By returning `CrawlerActions.DO_STOP_CRAWLING`, the crawler will stop crawling entirely.
-
-When returning `CrawlerActions.DO_CONTINUE_CRAWLING`, the crawler will continue like normally.
+* By returning `CrawlerActions.DO_SKIP_TO_NEXT`, this queue_item (request/response pair) will be skipped.
+* By returning `CrawlerActions.DO_STOP_CRAWLING`, the crawler will stop crawling entirely.
+* When returning `CrawlerActions.DO_CONTINUE_CRAWLING`, the crawler will continue like normally.
 
 ```python
 ...
