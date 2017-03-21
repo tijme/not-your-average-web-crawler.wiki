@@ -14,9 +14,9 @@ from nyawc.http.Request import Request
 options = Options()
 
 options.scope.protocol_must_match = False
-options.scope.subdomain_must_match = False
+options.scope.subdomain_must_match = True
 options.scope.domain_must_match = True
-options.scope.ignore_similar_requests = True
+options.scope.ignore_similar_requests = False
 options.scope.max_depth = None 
 
 crawler = Crawler(options)
