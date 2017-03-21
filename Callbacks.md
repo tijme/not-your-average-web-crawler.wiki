@@ -1,6 +1,6 @@
 ## Contents
 
-1. [How to use callbacks](#minimal-implementation)
+1. [How to use callbacks](#how-to-use-callbacks)
 2. [Available callbacks](#available-callbacks)
     1. [Before crawler start](#before-crawler-start)
     2. [After crawler finish](#after-crawler-finish)
