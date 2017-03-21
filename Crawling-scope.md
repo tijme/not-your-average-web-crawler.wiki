@@ -41,7 +41,7 @@ Only crawl pages with the same subdomain as the startpoint if True. If the start
 
 Only crawl pages with the same domain as the startpoint (e.g. only finnwea.com) if True. Default is True.
 
-> Please note that if you set this to false, chances are that he never stops crawling.
+> Please note that if you set this to false, chances are that it never stops crawling.
 
 `options.scope.domain_must_match = True`
 
