@@ -1,6 +1,7 @@
 **Introduction**
 * [[Installation]]
 * [[Getting started]]
+* [[Issues]]
 
 **Options**
 * [[Callbacks]]
