@@ -10,5 +10,5 @@
 * [[Performance]]
 
 **Your exploit**
-* [[How to implement]]
+* [[How to implement it]]
 * [[Example implementation]]
