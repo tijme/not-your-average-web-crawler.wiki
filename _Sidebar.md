@@ -18,6 +18,7 @@
 * [[How to implement it]]
 
 **Examples**
+* [[Authentication]]
 * [[Calculating 'done' percentage]]
 * [[Submitting custom form data]]
 * [[AngularJS sandbox escape]]
