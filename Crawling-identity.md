@@ -18,6 +18,7 @@ options.identity.cookies.set(name='gross_cookie', value='blech', domain='finnwea
 options.identity.headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36" # The user agent to make requests with. Default is Chrome.    
 }
+
 crawler = Crawler(options)
 crawler.start_with(Request("https://finnwea.com/"))
 ```
