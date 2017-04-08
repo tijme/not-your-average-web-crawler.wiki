@@ -12,7 +12,6 @@
 * [[Callbacks]]
 * [[Crawling scope]]
 * [[Crawling identity]]
-    * [[Authentication]]
 * [[Performance]]
 
 **Your exploit**
