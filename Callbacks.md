@@ -138,3 +138,45 @@ options.callbacks.request_after_finish = cb_request_after_finish
 
 ...
 ```
+
+### Before form autofill
+
+Can be used to run some code automatically filling in a form. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items), `elements`, which is an array of BeautifulSoup4 input elements found in the form and `form_data`, which is the (editable) form data that will be used in the request.
+
+* By returning `CrawlerActions.DO_AUTOFILL_FORM`, the form will be filled with random data.
+* By returning `CrawlerActions.DO_NOT_AUTOFILL_FORM`, only default input values will be used.
+
+```python
+...
+
+def cb_form_before_autofill(queue_item, elements, form_data):
+    # return CrawlerActions.DO_NOT_AUTOFILL_FORM
+
+    return CrawlerActions.DO_AUTOFILL_FORM
+
+options.callbacks.form_before_autofill = cb_form_before_autofill
+
+...
+```
+
+### After form autofill
+
+Can be used to run some code after the request started executing. It receives two arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items) and [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L189), which is the item (request/response pair) in the queue that will now be executed.
+
+* By returning `CrawlerActions.DO_SKIP_TO_NEXT`, this queue_item (request/response pair) will be skipped.
+* By returning `CrawlerActions.DO_STOP_CRAWLING`, the crawler will stop crawling entirely.
+* When returning `CrawlerActions.DO_CONTINUE_CRAWLING`, the crawler will continue like normally.
+
+```python
+...
+
+def cb_request_before_start(queue, queue_item):
+    # return CrawlerActions.DO_SKIP_TO_NEXT
+    # return CrawlerActions.DO_STOP_CRAWLING
+
+    return CrawlerActions.DO_CONTINUE_CRAWLING
+
+options.callbacks.request_before_start = cb_request_before_start
+
+...
+```
