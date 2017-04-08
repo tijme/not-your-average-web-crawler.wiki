@@ -6,6 +6,8 @@
     2. [After crawler finish](#after-crawler-finish)
     3. [Before request start](#before-request-start)
     4. [After request finish](#after-request-finish)
+    5. [Before form autofill](#before-form-autofill)
+    6. [After form autofill](#after-form-autofill)
 
 ## How to use callbacks
 
@@ -29,12 +31,20 @@ def cb_request_after_finish(queue, queue_item, new_queue_items):
     print("Finished request: {}".format(queue_item.request.url))
     return CrawlerActions.DO_CONTINUE_CRAWLING
 
+def cb_form_before_autofill(queue_item, elements, form_data):
+    return CrawlerActions.DO_AUTOFILL_FORM
+
+def cb_form_after_autofill(queue_item, elements, form_data):
+    pass
+
 options = Options()
 
 options.callbacks.crawler_before_start = cb_crawler_before_start
 options.callbacks.crawler_after_finish = cb_crawler_after_finish
 options.callbacks.request_before_start = cb_request_before_start
 options.callbacks.request_after_finish = cb_request_after_finish
+options.callbacks.form_before_autofill = cb_form_before_autofill
+options.callbacks.form_after_autofill = cb_form_after_autofill
 
 crawler = Crawler(options)
 crawler.start_with(Request("https://finnwea.com/"))
