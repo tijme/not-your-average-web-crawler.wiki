@@ -16,7 +16,6 @@ options = Options()
 options.scope.protocol_must_match = False
 options.scope.subdomain_must_match = True
 options.scope.domain_must_match = True
-options.scope.ignore_similar_requests = False
 options.scope.max_depth = None 
 
 crawler = Crawler(options)
@@ -44,12 +43,6 @@ Only crawl pages with the same domain as the startpoint (e.g. only finnwea.com) 
 > Please note that if you set this to false, chances are that it never stops crawling.
 
 `options.scope.domain_must_match = True`
-
-**Ignore similar requests**
-
-Ignore similar requests like `?page=1` & `?page=2` or `/page/1` and `/page/2` if True. Default is False.
-
-`options.scope.ignore_similar_requests = False`
 
 **Maximum crawling depth**
 
