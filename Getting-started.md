@@ -43,8 +43,8 @@ crawler.start_with(Request("https://finnwea.com/"))
 
 ### In the foreground
 
-`python example.py`
+`$ python example.py`
 
 ### In the background
 
-`python -u example.py > output.log`
+`$ python -u example.py > output.log`
