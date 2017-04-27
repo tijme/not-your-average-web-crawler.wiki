@@ -71,9 +71,9 @@ options.callbacks.crawler_before_start = cb_crawler_before_start
 
 ### After crawler finish
 
-Can be used to run some code after the crawler finished crawling. It receives one argument, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28).
+Can be used to run some code after the crawler finished crawling. It receives one argument, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py).
 
-* queue.get_all()[0].request contains a [Request](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/http/Request.py#L28).
+* queue.get_all()[0].request contains a [Request](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/http/Request.py).
 * queue.get_all()[0].response contains a [Response](http://docs.python-requests.org/en/master/).
 
 ```python
@@ -97,7 +97,7 @@ options.callbacks.crawler_after_finish = cb_crawler_after_finish
 
 ### Before request start
 
-Can be used to run some code after the request started executing. It receives two arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items) and [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L189), which is the item (request/response pair) in the queue that will now be executed.
+Can be used to run some code after the request started executing. It receives two arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py), which contains all the items currently in the queue (also finished items) and [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/QueueItem.py), which is the item (request/response pair) in the queue that will now be executed.
 
 * By returning `CrawlerActions.DO_SKIP_TO_NEXT`, this queue_item (request/response pair) will be skipped.
 * By returning `CrawlerActions.DO_STOP_CRAWLING`, the crawler will stop crawling entirely.
@@ -119,7 +119,7 @@ options.callbacks.request_before_start = cb_request_before_start
 
 ### After request finish
 
-Can be used to run some code after the request finished executing. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items), [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L189), which is the item (request/response pair) in the queue that will now be executed and `new_queue_items` (array of [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L189)), which contains the request/response pairs that were found during this request.
+Can be used to run some code after the request finished executing. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py), which contains all the items currently in the queue (also finished items), [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/QueueItem.py), which is the item (request/response pair) in the queue that will now be executed and `new_queue_items` (array of [queue_item](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/QueueItem.py)), which contains the request/response pairs that were found during this request.
 
 * By returning `CrawlerActions.DO_STOP_CRAWLING`, the crawler will stop crawling entirely.
 * When returning `CrawlerActions.DO_CONTINUE_CRAWLING`, the crawler will continue like normally.
@@ -143,7 +143,7 @@ options.callbacks.request_after_finish = cb_request_after_finish
 
 ### Before form autofill
 
-Can be used to run some code before automatically filling in a form. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items), `elements`, which is an array of BeautifulSoup4 input elements found in the form and `form_data`, which is the (editable) form data that will be used in the request.
+Can be used to run some code before automatically filling in a form. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py), which contains all the items currently in the queue (also finished items), `elements`, which is an array of BeautifulSoup4 input elements found in the form and `form_data`, which is the (editable) form data that will be used in the request.
 
 * By returning `CrawlerActions.DO_AUTOFILL_FORM`, the form will be filled with random data.
 * By returning `CrawlerActions.DO_NOT_AUTOFILL_FORM`, only default input values will be used.
@@ -163,7 +163,7 @@ options.callbacks.form_before_autofill = cb_form_before_autofill
 
 ### After form autofill
 
-Can be used to run some code after the crawler automatically filled in a form. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py#L28), which contains all the items currently in the queue (also finished items), `elements`, which is an array of BeautifulSoup4 input elements found in the form and `form_data`, which is the (editable) form data that will be used in the request.
+Can be used to run some code after the crawler automatically filled in a form. It receives three arguments, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py), which contains all the items currently in the queue (also finished items), `elements`, which is an array of BeautifulSoup4 input elements found in the form and `form_data`, which is the (editable) form data that will be used in the request.
 
 **Please note that this callback will not be called if `CrawlerActions.DO_NOT_AUTOFILL_FORM` was returned in the before callback.**
 
