@@ -47,6 +47,11 @@ Only crawl pages with the same domain as the startpoint (e.g. only finnwea.com) 
 
 **Maximum crawling depth**
 
-The maximum search depth. For example, 2 would be the start point and all the pages found on it. Default is None (unlimited).
+The maximum search depth. Default is None (unlimited).
+
+* 0 will only crawl the start request.
+* 1 will also crawl all requests found on the start request.
+* 2 will go one level deeper.
+* And so on...
 
 `options.scope.max_depth = None`
