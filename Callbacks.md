@@ -73,8 +73,8 @@ options.callbacks.crawler_before_start = cb_crawler_before_start
 
 Can be used to run some code after the crawler finished crawling. It receives one argument, [queue](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/Queue.py).
 
-* queue.get_all()[0].request contains a [Request](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/http/Request.py).
-* queue.get_all()[0].response contains a [Response](http://docs.python-requests.org/en/master/).
+* `queue.get_all()[0].request` contains a [Request](https://github.com/tijme/not-your-average-web-crawler/blob/master/nyawc/http/Request.py).
+* `queue.get_all()[0].response` contains a [Response](http://docs.python-requests.org/en/master/).
 
 ```python
 ...
