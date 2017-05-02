@@ -14,7 +14,7 @@ from nyawc.http.Request import Request
 
 options = Options()
 
-options.performance.max_threads = 8
+options.performance.max_threads = 10
 
 crawler = Crawler(options)
 crawler.start_with(Request("https://finnwea.com/"))
@@ -24,6 +24,6 @@ crawler.start_with(Request("https://finnwea.com/"))
 
 **Maximum threads**
 
-The maximum amount of simultaneous threads to use for crawling. Default is 4.
+The maximum amount of simultaneous threads to use for crawling. Default is 8.
 
-`options.performance.max_threads = 4`
+`options.performance.max_threads = 8`
