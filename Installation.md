@@ -8,12 +8,12 @@
 
 All releases of N.Y.A.W.C are available on PyPi ([link](https://pypi.python.org/pypi/nyawc/)).
 
-1. Make sure you are using Python 3.6 or higher.
+1. Make sure you are using Python 3.3 or higher.
 2. `$ pip install --upgrade nyawc`
 
 ## Download as ZIP
 
-1. Make sure you are using Python 3.6 or higher.
+1. Make sure you are using Python 3.3 or higher.
 2. Download and extract the ZIP file ([link](https://github.com/tijme/not-your-average-web-crawler/archive/master.zip)).
 3. Run the unit-tests to verify you have a working version.
     1. `$ python -m unittest discover`.
@@ -22,7 +22,7 @@ All releases of N.Y.A.W.C are available on PyPi ([link](https://pypi.python.org/
 
 ## Clone using GIT
 
-1. Make sure you are using Python 3.6 or higher.
+1. Make sure you are using Python 3.3 or higher.
 2. Clone the project 
     1. `$ git clone https://github.com/tijme/not-your-average-web-crawler.git`.
 3. Run the unit-tests to verify you have a working version.
