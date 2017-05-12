@@ -1,1 +1,1 @@
-The N.Y.A.W.C contribution guidelines are defined in the `CONTRIBUTING.rst` file. Please refer to [CONTRIBUTING.md](https://github.com/tijme/not-your-average-web-crawler/blob/master/CONTRIBUTING.rst) for all the details.
+The N.Y.A.W.C contribution guidelines are defined in the `CONTRIBUTING.rst` file. Please refer to [CONTRIBUTING.rst](https://github.com/tijme/not-your-average-web-crawler/blob/master/CONTRIBUTING.rst) for all the details.
